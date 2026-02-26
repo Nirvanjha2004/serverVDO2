@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.*
+*.md
+.git
+.gitignore
+.vscode
+.idea
+Dockerfile
+.dockerignore
+Thumbs.db
